@@ -1,0 +1,31 @@
+def extract_period(self):
+
+    nome = self.pdf_file.name.upper()
+
+    meses = {
+        "ENE": 1,
+        "FEB": 2,
+        "MAR": 3,
+        "ABR": 4,
+        "MAY": 5,
+        "JUN": 6,
+        "JUL": 7,
+        "AGO": 8,
+        "SEP": 9,
+        "OCT": 10,
+        "NOV": 11,
+        "DIC": 12,
+    }
+
+    match = re.search(
+        r"(ENE|FEB|MAR|ABR|MAY|JUN|JUL|AGO|SEP|OCT|NOV|DIC)_(\d{4})",
+        nome
+    )
+
+    if not match:
+        return None, None
+
+    mes = meses[match.group(1)]
+    ano = int(match.group(2))
+
+    return ano, mes

@@ -1,0 +1,14 @@
+{
+    "pais": "BR",
+    "fonte": "IBGE/SIDRA",
+    "indice": "SINAPI",
+    "ano": 2026,
+    "mes": 10,
+    "indice_geral": 2005.57,
+    "variacao_mensal": null,
+    "variacao_ano": null,
+    "variacao_anual": null,
+    "data_referencia": "2026-10",
+    "data_coleta": "2026-12-01T10:50:08.328195",
+    "metadados": {}
+}

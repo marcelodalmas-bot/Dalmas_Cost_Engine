@@ -1,0 +1,9 @@
+DALMAS COST ENGINE - V7.0
+============================================================
+
+CORE: 12
+SUPORTE: 67
+AUDITORIA: 14
+TESTES: 11
+MIGRACOES: 2
+LEGADO: 6

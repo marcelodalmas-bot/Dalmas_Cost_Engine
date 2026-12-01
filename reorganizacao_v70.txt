@@ -1,0 +1,9 @@
+DALMAS COST ENGINE - SPRINT V7.0
+============================================================
+
+CORE: 12
+AUDITORIA: 13
+TESTES: 11
+MIGRACOES: 2
+LEGADO: 6
+OUTROS: 66

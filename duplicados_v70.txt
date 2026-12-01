@@ -1,0 +1,28 @@
+AUDITORIA DE DUPLICADOS
+============================================================
+
+
+GRUPO: base_testes
+  excel\base_testes.py
+  app\excel\base_testes.py
+
+GRUPO: exportar_inteligencia_excel
+  agents\exportar_inteligencia_excel.py
+  agents\exportar_inteligencia_excel_v2.py
+  agents\exportar_inteligencia_excel_v3.py
+
+GRUPO: exportar_vrn_excel
+  exportar_vrn_excel.py
+  exportar_vrn_excel_v2.py
+
+GRUPO: seed_countries
+  seed_countries.py
+  database\seed_countries.py
+
+GRUPO: seed_custos
+  seed_custos_v2.py
+  seed_custos_v3.py
+
+GRUPO: seed_palavras_chave
+  seed_palavras_chave.py
+  seed_palavras_chave_v2.py

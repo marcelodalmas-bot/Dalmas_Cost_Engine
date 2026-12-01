@@ -1,0 +1,14 @@
+{
+    "pais": "EC",
+    "fonte": "INEC",
+    "indice": "IPCO",
+    "ano": 2020,
+    "mes": 10,
+    "indice_geral": 323.82,
+    "variacao_mensal": null,
+    "variacao_ano": null,
+    "variacao_anual": null,
+    "data_referencia": "2020-10",
+    "data_coleta": "2026-11-30T15:58:05.723954",
+    "metadados": {}
+}
