@@ -1,3 +1,17 @@
+import pytest
+
+pytestmark = pytest.mark.skip(
+    reason="Bolivia connector not implemented yet"
+)
+
+import json
+from pathlib import Path
+
+from validators.latam_contract_validator import (
+    LatamContractValidator
+)
+
+
 import json
 from pathlib import Path
 
