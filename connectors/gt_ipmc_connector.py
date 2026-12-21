@@ -1,20 +1,14 @@
 """
 DALMAS COST ENGINE
-
 Guatemala IPMC Connector
 
-Fonte:
-INE Guatemala
-
-Indicador:
-IPMC
-
-País:
-GT
+Fonte: INE Guatemala
+Indicador: IPMC
+País: GT
 """
 
+import time
 from pathlib import Path
-from datetime import datetime
 
 import requests
 
@@ -37,6 +31,20 @@ class GuatemalaIPMCConnector:
         / "gt_ipmc_latest.xlsx"
     )
 
+    FALLBACK_FILE = (
+        ROOT_DIR
+        / "data"
+        / "raw"
+        / "ipmc-septiembre-2026.xlsx"
+    )
+
+    MAX_RETRIES = 3
+
+    CONNECT_TIMEOUT = 15
+    READ_TIMEOUT = 30
+
+    RETRY_DELAY = 5
+
     def download(self):
 
         self.XLSX_FILE.parent.mkdir(
@@ -44,30 +52,93 @@ class GuatemalaIPMCConnector:
             exist_ok=True
         )
 
-        response = requests.get(
-            self.DOWNLOAD_URL,
-            timeout=120
+        for tentativa in range(
+            1,
+            self.MAX_RETRIES + 1
+        ):
+
+            try:
+
+                print(
+                    f"Download Guatemala "
+                    f"tentativa {tentativa}/"
+                    f"{self.MAX_RETRIES}"
+                )
+
+                response = requests.get(
+                    self.DOWNLOAD_URL,
+                    timeout=(
+                        self.CONNECT_TIMEOUT,
+                        self.READ_TIMEOUT
+                    )
+                )
+
+                response.raise_for_status()
+
+                with open(
+                    self.XLSX_FILE,
+                    "wb"
+                ) as arquivo:
+
+                    arquivo.write(
+                        response.content
+                    )
+
+                print(
+                    "Download concluído:",
+                    self.XLSX_FILE
+                )
+
+                return self.XLSX_FILE
+
+            except requests.exceptions.RequestException as erro:
+
+                print(
+                    "Falha no download:",
+                    erro
+                )
+
+                if tentativa < self.MAX_RETRIES:
+
+                    time.sleep(
+                        self.RETRY_DELAY
+                    )
+
+        print(
+            "Download indisponível. "
+            "Verificando fallback local."
         )
 
-        response.raise_for_status()
+        if self.XLSX_FILE.exists():
 
-        with open(
-            self.XLSX_FILE,
-            "wb"
-        ) as f:
-
-            f.write(
-                response.content
+            print(
+                "Utilizando arquivo existente:",
+                self.XLSX_FILE
             )
 
-        return self.XLSX_FILE
+            return self.XLSX_FILE
+
+        if self.FALLBACK_FILE.exists():
+
+            print(
+                "Utilizando fallback:",
+                self.FALLBACK_FILE
+            )
+
+            return self.FALLBACK_FILE
+
+        raise RuntimeError(
+            "Falha no download IPMC Guatemala "
+            "e nenhum arquivo local disponível."
+        )
 
     def run(self):
 
         arquivo = self.download()
 
         print(
-            f"Arquivo salvo: {arquivo}"
+            "Arquivo IPMC disponível:",
+            arquivo
         )
 
         return arquivo
