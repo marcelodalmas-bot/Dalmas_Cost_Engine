@@ -1,252 +1,169 @@
-"""
-DALMAS COST ENGINE
-Testes offline do conector IPMC Guatemala.
-
-Não acessa a internet.
-Não modifica os arquivos reais do projeto.
+"""Testes offline de timeout, retries e fallback do IPMC Guatemala.
+Compatíveis com download em stream e validação XLSX antes de os.replace().
 """
 
-from unittest.mock import Mock
+from io import BytesIO
 
 import pytest
 import requests
+from openpyxl import Workbook
 
-from connectors.gt_ipmc_connector import GuatemalaIPMCConnector
+from connectors import gt_ipmc_connector as module
+
+
+HEADERS = [
+    "AÑO", "MES", "GRUPO", "SECCIÓN", "SUBSECCIÓN",
+    "CÓDIGO ARTÍCULO", "NOMBRE ARTÍCULO", "UNIDAD DE MEDIDA", "ÍNDICE",
+]
+
+
+def xlsx_valido():
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.append(HEADERS)
+    sheet.append([2026, "Septiembre", "A", 1, None, 1, "Material teste", "unidad", 142.05])
+    buffer = BytesIO()
+    workbook.save(buffer)
+    workbook.close()
+    return buffer.getvalue()
+
+
+class RespostaSimulada:
+    def __init__(self, conteudo=b"", erro_http=None):
+        self.conteudo = conteudo
+        self.erro_http = erro_http
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+    def raise_for_status(self):
+        if self.erro_http:
+            raise self.erro_http
+
+    def iter_content(self, chunk_size):
+        for inicio in range(0, len(self.conteudo), chunk_size):
+            yield self.conteudo[inicio:inicio + chunk_size]
 
 
 @pytest.fixture
 def connector(tmp_path, monkeypatch):
-    """Conector isolado em diretório temporário."""
-
-    instancia = GuatemalaIPMCConnector()
-
-    instancia.XLSX_FILE = (
-        tmp_path / "gt_ipmc_latest.xlsx"
-    )
-
-    instancia.FALLBACK_FILE = (
-        tmp_path / "ipmc-septiembre-2026.xlsx"
-    )
-
+    instancia = module.GuatemalaIPMCConnector()
+    instancia.XLSX_FILE = tmp_path / "gt_ipmc_latest.xlsx"
+    instancia.FALLBACK_FILE = tmp_path / "ipmc-septiembre-2026.xlsx"
     instancia.MAX_RETRIES = 3
     instancia.CONNECT_TIMEOUT = 15
     instancia.READ_TIMEOUT = 30
     instancia.RETRY_DELAY = 0
-
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.time.sleep",
-        lambda _: None,
-    )
-
+    monkeypatch.setattr(module.time, "sleep", lambda _: None)
     return instancia
 
 
 def test_timeout_tres_tentativas(connector, monkeypatch):
-    """Confirma três tentativas após timeout."""
-
     chamadas = []
 
-    def simular_timeout(*args, **kwargs):
+    def timeout(*args, **kwargs):
         chamadas.append(1)
-        raise requests.exceptions.Timeout(
-            "Timeout simulado"
-        )
+        raise requests.exceptions.Timeout("Timeout simulado")
 
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        simular_timeout,
-    )
-
-    with pytest.raises(
-        RuntimeError,
-        match="nenhum arquivo local",
-    ):
+    monkeypatch.setattr(module.requests, "get", timeout)
+    with pytest.raises(RuntimeError, match="nenhum XLSX local valido"):
         connector.download()
-
     assert len(chamadas) == 3
+    assert not connector.XLSX_FILE.exists()
 
 
 def test_timeout_configurado(connector, monkeypatch):
-    """Confirma os parâmetros de timeout."""
-
     parametros = []
 
-    resposta = Mock()
-    resposta.content = b"arquivo simulado"
-    resposta.raise_for_status.return_value = None
-
-    def simular_requisicao(*args, **kwargs):
+    def request(*args, **kwargs):
         parametros.append(kwargs)
-        return resposta
+        return RespostaSimulada(xlsx_valido())
 
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        simular_requisicao,
-    )
-
-    connector.download()
-
+    monkeypatch.setattr(module.requests, "get", request)
+    assert connector.download() == connector.XLSX_FILE
     assert parametros[0]["timeout"] == (15, 30)
+    assert parametros[0]["stream"] is True
+    module.GuatemalaIPMCConnector.validate_xlsx(connector.XLSX_FILE)
 
 
 def test_recuperacao_apos_timeout(connector, monkeypatch):
-    """Primeira tentativa falha; segunda funciona."""
-
     chamadas = []
 
-    resposta = Mock()
-    resposta.content = b"arquivo recuperado"
-    resposta.raise_for_status.return_value = None
-
-    def simular_requisicao(*args, **kwargs):
+    def request(*args, **kwargs):
         chamadas.append(1)
-
         if len(chamadas) == 1:
-            raise requests.exceptions.Timeout(
-                "Timeout inicial"
-            )
+            raise requests.exceptions.Timeout("Primeira tentativa")
+        return RespostaSimulada(xlsx_valido())
 
-        return resposta
-
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        simular_requisicao,
-    )
-
-    resultado = connector.download()
-
+    monkeypatch.setattr(module.requests, "get", request)
+    assert connector.download() == connector.XLSX_FILE
     assert len(chamadas) == 2
-    assert resultado == connector.XLSX_FILE
-    assert (
-        connector.XLSX_FILE.read_bytes()
-        == b"arquivo recuperado"
-    )
+    connector.validate_xlsx(connector.XLSX_FILE)
 
 
 def test_fallback_arquivo_principal(connector, monkeypatch):
-    """Preserva o arquivo principal quando a rede falha."""
+    conteudo = xlsx_valido()
+    connector.XLSX_FILE.write_bytes(conteudo)
 
-    connector.XLSX_FILE.write_bytes(
-        b"arquivo existente"
-    )
+    def offline(*args, **kwargs):
+        raise requests.exceptions.ConnectionError("Sem conexão")
 
-    def falha_rede(*args, **kwargs):
-        raise requests.exceptions.ConnectionError(
-            "Servidor indisponivel"
-        )
-
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        falha_rede,
-    )
-
-    resultado = connector.download()
-
-    assert resultado == connector.XLSX_FILE
-    assert (
-        connector.XLSX_FILE.read_bytes()
-        == b"arquivo existente"
-    )
+    monkeypatch.setattr(module.requests, "get", offline)
+    assert connector.download() == connector.XLSX_FILE
+    assert connector.XLSX_FILE.read_bytes() == conteudo
 
 
 def test_fallback_arquivo_secundario(connector, monkeypatch):
-    """Utiliza o arquivo alternativo."""
+    conteudo = xlsx_valido()
+    connector.FALLBACK_FILE.write_bytes(conteudo)
 
-    connector.FALLBACK_FILE.write_bytes(
-        b"fallback local"
-    )
+    def offline(*args, **kwargs):
+        raise requests.exceptions.ConnectionError("Sem conexão")
 
-    def falha_rede(*args, **kwargs):
-        raise requests.exceptions.ConnectionError(
-            "Falha simulada"
-        )
-
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        falha_rede,
-    )
-
-    resultado = connector.download()
-
-    assert resultado == connector.FALLBACK_FILE
-    assert (
-        connector.FALLBACK_FILE.read_bytes()
-        == b"fallback local"
-    )
+    monkeypatch.setattr(module.requests, "get", offline)
+    assert connector.download() == connector.FALLBACK_FILE
+    assert connector.FALLBACK_FILE.read_bytes() == conteudo
+    assert not connector.XLSX_FILE.exists()
 
 
 def test_erro_http_com_fallback(connector, monkeypatch):
-    """Erro HTTP 503 com recuperação local."""
-
-    connector.XLSX_FILE.write_bytes(
-        b"arquivo preservado"
-    )
-
-    resposta = Mock()
-    resposta.raise_for_status.side_effect = (
-        requests.exceptions.HTTPError("HTTP 503")
-    )
-
+    conteudo = xlsx_valido()
+    connector.XLSX_FILE.write_bytes(conteudo)
     monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        lambda *args, **kwargs: resposta,
+        module.requests, "get",
+        lambda *args, **kwargs: RespostaSimulada(
+            erro_http=requests.exceptions.HTTPError("HTTP 503")
+        ),
     )
-
-    resultado = connector.download()
-
-    assert resultado == connector.XLSX_FILE
-    assert (
-        connector.XLSX_FILE.read_bytes()
-        == b"arquivo preservado"
-    )
+    assert connector.download() == connector.XLSX_FILE
+    assert connector.XLSX_FILE.read_bytes() == conteudo
 
 
 def test_sem_rede_sem_fallback(connector, monkeypatch):
-    """Falha controlada quando não existem arquivos."""
-
     chamadas = []
 
-    def falha_rede(*args, **kwargs):
+    def offline(*args, **kwargs):
         chamadas.append(1)
-        raise requests.exceptions.ConnectionError(
-            "Sem conexão"
-        )
+        raise requests.exceptions.ConnectionError("Sem conexão")
 
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        falha_rede,
-    )
-
-    with pytest.raises(RuntimeError):
+    monkeypatch.setattr(module.requests, "get", offline)
+    with pytest.raises(RuntimeError, match="nenhum XLSX local valido"):
         connector.download()
-
     assert len(chamadas) == 3
     assert not connector.XLSX_FILE.exists()
 
 
 def test_sucesso_primeira_tentativa(connector, monkeypatch):
-    """Download bem-sucedido sem novas tentativas."""
-
     chamadas = []
 
-    resposta = Mock()
-    resposta.content = b"download simulado"
-    resposta.raise_for_status.return_value = None
-
-    def simular_requisicao(*args, **kwargs):
+    def request(*args, **kwargs):
         chamadas.append(1)
-        return resposta
+        return RespostaSimulada(xlsx_valido())
 
-    monkeypatch.setattr(
-        "connectors.gt_ipmc_connector.requests.get",
-        simular_requisicao,
-    )
-
-    resultado = connector.download()
-
+    monkeypatch.setattr(module.requests, "get", request)
+    assert connector.download() == connector.XLSX_FILE
     assert len(chamadas) == 1
-    assert resultado == connector.XLSX_FILE
-    assert (
-        connector.XLSX_FILE.read_bytes()
-        == b"download simulado"
-    )
+    connector.validate_xlsx(connector.XLSX_FILE)

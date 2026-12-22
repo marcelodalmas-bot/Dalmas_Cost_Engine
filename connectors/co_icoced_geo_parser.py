@@ -15,6 +15,15 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_XLSX = ROOT / "data" / "raw" / "co_icoced_oct2026.xlsx"
+# Mapeamento explícito do domínio Cali AU, conforme rodapé do Anexo 1.
+# Esse índice representa o domínio agregado, não valores municipais individuais.
+MUNICIPIO_A_DOMINIO = {
+    "cali": "Cali AU",
+    "palmira": "Cali AU",
+    "jamundi": "Cali AU",
+    "yumbo": "Cali AU",
+}
+
 MONTHS = {
     "enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
     "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
@@ -72,11 +81,13 @@ def consultar_icoced(cidade="Cali", ano=2026, mes=10, arquivo=DEFAULT_XLSX):
     sheet = pd.read_excel(arquivo, sheet_name="Anexo 1", header=None, engine="openpyxl")
     domains = _domains(sheet)
     wanted = _normalize(cidade)
+    domain_requested = MUNICIPIO_A_DOMINIO.get(wanted, cidade)
+    wanted_domain = _normalize(domain_requested)
     matches = []
     for title, col in domains.items():
         normalized = _normalize(title)
         short = re.sub(r"\s+(au|am|ar)$", "", normalized).strip()
-        if wanted in (normalized, short):
+        if wanted_domain in (normalized, short):
             matches.append((title, col))
     if len(matches) != 1:
         raise ValueError(
@@ -115,6 +126,9 @@ def consultar_icoced(cidade="Cali", ano=2026, mes=10, arquivo=DEFAULT_XLSX):
         "metadados": {
             "dominio_geografico": domain.rstrip("* "),
             "cidade_consultada": cidade,
+            "municipio_consultado": cidade if wanted in MUNICIPIO_A_DOMINIO else None,
+            "mapeamento_municipal": wanted in MUNICIPIO_A_DOMINIO,
+            "municipios_abrangidos": ["Cali", "Jamundí", "Palmira", "Yumbo"] if _normalize(domain) == "cali au" else None,
             "abrangencia": "domínio geográfico (não necessariamente município isolado)",
             "base_indice": "dezembro de 2021 = 100",
             "arquivo_origem": arquivo.name,
