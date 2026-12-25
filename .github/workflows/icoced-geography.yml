@@ -1,0 +1,48 @@
+name: ICOCED Geographic Catalog CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "config/co_icoced_geography.json"
+      - "connectors/co_icoced_geo_parser.py"
+      - "tests/test_co_icoced_catalog.py"
+      - "tests/test_co_icoced_19_domains.py"
+      - "tests/test_co_icoced_geo_mapping.py"
+      - "tests/test_co_icoced_bogota_medellin.py"
+      - ".github/workflows/icoced-geography.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "config/co_icoced_geography.json"
+      - "connectors/co_icoced_geo_parser.py"
+      - "tests/test_co_icoced_catalog.py"
+      - "tests/test_co_icoced_19_domains.py"
+      - "tests/test_co_icoced_geo_mapping.py"
+      - "tests/test_co_icoced_bogota_medellin.py"
+      - ".github/workflows/icoced-geography.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-icoced-geography:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install test dependencies
+        run: python -m pip install pytest pandas openpyxl
+      - name: Validate catalog and geographic parser (offline)
+        run: |
+          python -m pytest \
+            tests/test_co_icoced_catalog.py \
+            tests/test_co_icoced_19_domains.py \
+            tests/test_co_icoced_geo_mapping.py \
+            tests/test_co_icoced_bogota_medellin.py \
+            -q
