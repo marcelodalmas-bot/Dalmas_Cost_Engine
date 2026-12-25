@@ -1,0 +1,169 @@
+{
+  "pais": "CO",
+  "indice": "ICOCED",
+  "status": "composicao_municipal_documentada",
+  "fonte": "DANE, Ficha metodológica ICOCED, fevereiro de 2022, seção Cobertura geográfica",
+  "url_fonte": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+  "observacoes": [
+    "Os nomes de domínios seguem as chaves existentes no projeto; grafias de municípios foram normalizadas para uso legível.",
+    "Não contém códigos DIVIPOLA; esses códigos exigem verificação independente.",
+    "Arquivo de referência; não substitui automaticamente config/co_icoced_geography.json nem a auditoria existente.",
+    "A cobertura documentada é a da ficha metodológica de fevereiro de 2022."
+  ],
+  "total_dominios": 19,
+  "total_municipios": 57,
+  "dominios": [
+    {
+      "dominio": "Valle del Aburra",
+      "municipios": [
+        "Medellín",
+        "Barbosa",
+        "Bello",
+        "Caldas",
+        "Copacabana",
+        "Envigado",
+        "Girardota",
+        "Itagüí",
+        "La Estrella",
+        "Rionegro",
+        "Sabaneta"
+      ]
+    },
+    {
+      "dominio": "Barranquilla AM",
+      "municipios": [
+        "Barranquilla",
+        "Galapa",
+        "Malambo",
+        "Puerto Colombia",
+        "Soledad"
+      ]
+    },
+    {
+      "dominio": "Bogotá_Cundinamarca AR",
+      "municipios": [
+        "Bogotá",
+        "Cajicá",
+        "Chía",
+        "Cota",
+        "Facatativá",
+        "Funza",
+        "Fusagasugá",
+        "La Calera",
+        "Madrid",
+        "Mosquera",
+        "Soacha",
+        "Sopó",
+        "Zipaquirá"
+      ]
+    },
+    {
+      "dominio": "Cartagena AU",
+      "municipios": [
+        "Cartagena",
+        "Turbaco"
+      ]
+    },
+    {
+      "dominio": "Tunja AU",
+      "municipios": [
+        "Tunja"
+      ]
+    },
+    {
+      "dominio": "Manizales AU",
+      "municipios": [
+        "Manizales",
+        "Villamaría"
+      ]
+    },
+    {
+      "dominio": "Popayán AU",
+      "municipios": [
+        "Popayán"
+      ]
+    },
+    {
+      "dominio": "Valledupar AU",
+      "municipios": [
+        "Valledupar"
+      ]
+    },
+    {
+      "dominio": "Montería AU",
+      "municipios": [
+        "Montería"
+      ]
+    },
+    {
+      "dominio": "Neiva AU",
+      "municipios": [
+        "Neiva"
+      ]
+    },
+    {
+      "dominio": "Santa Marta AU",
+      "municipios": [
+        "Santa Marta"
+      ]
+    },
+    {
+      "dominio": "Villavicencio AU",
+      "municipios": [
+        "Villavicencio"
+      ]
+    },
+    {
+      "dominio": "Pasto AU",
+      "municipios": [
+        "Pasto"
+      ]
+    },
+    {
+      "dominio": "Cúcuta AM",
+      "municipios": [
+        "Cúcuta",
+        "El Zulia",
+        "Los Patios",
+        "Villa del Rosario"
+      ]
+    },
+    {
+      "dominio": "Armenia AU",
+      "municipios": [
+        "Armenia"
+      ]
+    },
+    {
+      "dominio": "Centro Occidente AM",
+      "municipios": [
+        "Pereira",
+        "Dosquebradas"
+      ]
+    },
+    {
+      "dominio": "Bucaramanga AM",
+      "municipios": [
+        "Bucaramanga",
+        "Floridablanca",
+        "Girón",
+        "Piedecuesta"
+      ]
+    },
+    {
+      "dominio": "Ibagué AU",
+      "municipios": [
+        "Ibagué"
+      ]
+    },
+    {
+      "dominio": "Cali AU",
+      "municipios": [
+        "Cali",
+        "Jamundí",
+        "Palmira",
+        "Yumbo"
+      ]
+    }
+  ]
+}
