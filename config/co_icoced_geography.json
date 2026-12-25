@@ -1,0 +1,145 @@
+{
+  "catalogo": "ICOCED - domínios geográficos e municípios confirmados",
+  "pais": "CO",
+  "fonte": "DANE",
+  "indicador": "ICOCED",
+  "referencia_anexo": "outubro/2026, Anexo 1",
+  "base_indice": "dezembro/2021 = 100",
+  "status": "parcial: 19 domínios catalogados; composição municipal completa ainda não verificada",
+  "aviso": "Os índices representam domínios geográficos, não necessariamente municípios isolados. Não presumir cobertura de municípios não listados.",
+  "fonte_url": "https://www.dane.gov.co/files/operaciones/ICOCED/anex-ICOCED-oct2026.xlsx",
+  "dominios": [
+    {
+      "nome": "Valle del Aburra",
+      "municipios_confirmados": [
+        "Medellín"
+      ],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Barranquilla AM",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Bogotá_Cundinamarca AR",
+      "municipios_confirmados": [
+        "Bogotá"
+      ],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Cartagena AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Tunja AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Manizales AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Popayán AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Valledupar AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Montería AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Neiva AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Santa Marta AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Villavicencio AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Pasto AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Cúcuta AM",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Armenia AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Centro Occidente AM",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Bucaramanga AM",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Ibagué AU",
+      "municipios_confirmados": [],
+      "composicao_municipal_completa_verificada": false,
+      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+    },
+    {
+      "nome": "Cali AU",
+      "municipios_confirmados": [
+        "Cali",
+        "Jamundí",
+        "Palmira",
+        "Yumbo"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição Cali AU identificada no rodapé do Anexo 1."
+    }
+  ],
+  "aliases_consulta": {
+    "bogota": "Bogotá_Cundinamarca AR",
+    "medellin": "Valle del Aburra",
+    "medelin": "Valle del Aburra",
+    "cali": "Cali AU",
+    "palmira": "Cali AU",
+    "jamundi": "Cali AU",
+    "yumbo": "Cali AU"
+  }
+}
