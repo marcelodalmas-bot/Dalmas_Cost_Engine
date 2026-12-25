@@ -1,3 +1,4 @@
+
 name: ICOCED Geographic Catalog CI
 
 on:
@@ -37,7 +38,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install test dependencies
-        run: python -m pip install pytest pandas openpyxl
+        run: python -m pip install pytest pytest-cov pandas openpyxl
       - name: Validate catalog and geographic parser (offline)
         run: |
           python -m pytest \
