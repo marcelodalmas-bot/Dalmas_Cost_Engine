@@ -1,0 +1,75 @@
+{
+  "esquema": "co_icoced_municipal_audit_v1",
+  "pais": "CO",
+  "indice": "ICOCED",
+  "fonte_institucional": "DANE",
+  "total_municipios_informado_pelo_dane": 57,
+  "total_dominios_informado_pelo_dane": 19,
+  "fonte_cobertura": "https://www.dane.gov.co/files/operaciones/ICOCED/bol-ICOCED-jun2026.pdf",
+  "nota": "Este arquivo é uma auditoria parcial, NÃO é uma lista oficial dos 57 municípios. Não usar para gerar aliases automaticamente. Status confirmado_no_projeto significa teste local, não comprovação documental individual.",
+  "registros": [
+    {
+      "municipio": "Cali",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Palmira",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Jamundí",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Yumbo",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Bogotá",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Medellín",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+    },
+    {
+      "municipio": "Bello",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "pendente",
+      "fonte_icoced_municipal": null,
+      "codigo_divipola": null,
+      "habilitado_no_parser": false,
+      "observacao": "Candidato para pesquisa; não presumir inclusão na cobertura ICOCED."
+    }
+  ]
+}
