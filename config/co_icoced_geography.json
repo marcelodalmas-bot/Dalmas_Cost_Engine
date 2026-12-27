@@ -5,121 +5,189 @@
   "indicador": "ICOCED",
   "referencia_anexo": "outubro/2026, Anexo 1",
   "base_indice": "dezembro/2021 = 100",
-  "status": "parcial: 19 domínios catalogados; composição municipal completa ainda não verificada",
-  "aviso": "Os índices representam domínios geográficos, não necessariamente municípios isolados. Não presumir cobertura de municípios não listados.",
+  "status": "57 municípios documentados na ficha metodológica DANE de fevereiro/2022; aliases operacionais mantidos da versão anterior até atualizar auditoria e testes",
+  "aviso": "Índices representam domínios geográficos e não municípios isolados. Lista de 2022; verificar alterações posteriores.",
   "fonte_url": "https://www.dane.gov.co/files/operaciones/ICOCED/anex-ICOCED-oct2026.xlsx",
+  "fonte_composicao_municipal_url": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
   "dominios": [
     {
       "nome": "Valle del Aburra",
       "municipios_confirmados": [
-        "Medellín"
+        "Medellín",
+        "Barbosa",
+        "Bello",
+        "Caldas",
+        "Copacabana",
+        "Envigado",
+        "Girardota",
+        "Itagüí",
+        "La Estrella",
+        "Rionegro",
+        "Sabaneta"
       ],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Barranquilla AM",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Barranquilla",
+        "Galapa",
+        "Malambo",
+        "Puerto Colombia",
+        "Soledad"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Bogotá_Cundinamarca AR",
       "municipios_confirmados": [
-        "Bogotá"
+        "Bogotá",
+        "Cajicá",
+        "Chía",
+        "Cota",
+        "Facatativá",
+        "Funza",
+        "Fusagasugá",
+        "La Calera",
+        "Madrid",
+        "Mosquera",
+        "Soacha",
+        "Sopó",
+        "Zipaquirá"
       ],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Cartagena AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Cartagena",
+        "Turbaco"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Tunja AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Tunja"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Manizales AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Manizales",
+        "Villamaría"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Popayán AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Popayán"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Valledupar AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Valledupar"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Montería AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Montería"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Neiva AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Neiva"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Santa Marta AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Santa Marta"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Villavicencio AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Villavicencio"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Pasto AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Pasto"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Cúcuta AM",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Cúcuta",
+        "El Zulia",
+        "Los Patios",
+        "Villa del Rosario"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Armenia AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Armenia"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Centro Occidente AM",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Pereira",
+        "Dosquebradas"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Bucaramanga AM",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Bucaramanga",
+        "Floridablanca",
+        "Girón",
+        "Piedecuesta"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Ibagué AU",
-      "municipios_confirmados": [],
-      "composicao_municipal_completa_verificada": false,
-      "observacao": "Municípios adicionais e abrangência completa pendentes de verificação oficial."
+      "municipios_confirmados": [
+        "Ibagué"
+      ],
+      "composicao_municipal_completa_verificada": true,
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     },
     {
       "nome": "Cali AU",
@@ -130,7 +198,7 @@
         "Yumbo"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição Cali AU identificada no rodapé do Anexo 1."
+      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
     }
   ],
   "aliases_consulta": {

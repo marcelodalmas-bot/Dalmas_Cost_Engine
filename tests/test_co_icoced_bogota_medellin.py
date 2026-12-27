@@ -65,7 +65,17 @@ def test_mapeamento_municipal_e_indices(
     assert meta["municipio_consultado"] == cidade
     assert meta["cidade_consultada"] == cidade
     assert meta["mapeamento_municipal"] is True
-    assert meta["municipios_abrangidos"] is None
+    municipios = meta["municipios_abrangidos"]
+
+    assert isinstance(municipios, list)
+
+    if meta["dominio_geografico"] == "Bogotá_Cundinamarca AR":
+        assert len(municipios) == 13
+        assert "Bogotá" in municipios
+
+    elif meta["dominio_geografico"] == "Valle del Aburra":
+        assert len(municipios) == 11
+        assert "Medellín" in municipios
     assert meta["planilha"] == "Anexo 1"
 
 
