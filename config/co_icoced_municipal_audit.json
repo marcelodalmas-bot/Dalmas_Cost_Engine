@@ -5,71 +5,521 @@
   "fonte_institucional": "DANE",
   "total_municipios_informado_pelo_dane": 57,
   "total_dominios_informado_pelo_dane": 19,
-  "fonte_cobertura": "https://www.dane.gov.co/files/operaciones/ICOCED/bol-ICOCED-jun2026.pdf",
-  "nota": "Este arquivo é uma auditoria parcial, NÃO é uma lista oficial dos 57 municípios. Não usar para gerar aliases automaticamente. Status confirmado_no_projeto significa teste local, não comprovação documental individual.",
+  "fonte_cobertura": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+  "nota": "Auditoria dos 57 municípios com associação documentada na ficha metodológica de fevereiro/2022. Não certifica atualizações posteriores nem códigos DIVIPOLA.",
   "registros": [
     {
-      "municipio": "Cali",
-      "dominio_proposto": "Cali AU",
+      "municipio": "Medellín",
+      "dominio_proposto": "Valle del Aburra",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
-      "municipio": "Palmira",
-      "dominio_proposto": "Cali AU",
+      "municipio": "Barbosa",
+      "dominio_proposto": "Valle del Aburra",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
-      "municipio": "Jamundí",
-      "dominio_proposto": "Cali AU",
+      "municipio": "Bello",
+      "dominio_proposto": "Valle del Aburra",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
-      "municipio": "Yumbo",
-      "dominio_proposto": "Cali AU",
+      "municipio": "Caldas",
+      "dominio_proposto": "Valle del Aburra",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Copacabana",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Envigado",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Girardota",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Itagüí",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "La Estrella",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Rionegro",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Sabaneta",
+      "dominio_proposto": "Valle del Aburra",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Barranquilla",
+      "dominio_proposto": "Barranquilla AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Galapa",
+      "dominio_proposto": "Barranquilla AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Malambo",
+      "dominio_proposto": "Barranquilla AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Puerto Colombia",
+      "dominio_proposto": "Barranquilla AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Soledad",
+      "dominio_proposto": "Barranquilla AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
       "municipio": "Bogotá",
       "dominio_proposto": "Bogotá_Cundinamarca AR",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
-      "municipio": "Medellín",
-      "dominio_proposto": "Valle del Aburra",
+      "municipio": "Cajicá",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
       "status": "confirmado_no_projeto",
-      "fonte_icoced_municipal": null,
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
       "habilitado_no_parser": true,
-      "observacao": "Mapeamento existente e testado no projeto; comprovação documental municipal individual ainda deve ser anexada."
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     },
     {
-      "municipio": "Bello",
-      "dominio_proposto": "Valle del Aburra",
-      "status": "pendente",
-      "fonte_icoced_municipal": null,
+      "municipio": "Chía",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
       "codigo_divipola": null,
-      "habilitado_no_parser": false,
-      "observacao": "Candidato para pesquisa; não presumir inclusão na cobertura ICOCED."
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Cota",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Facatativá",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Funza",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Fusagasugá",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "La Calera",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Madrid",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Mosquera",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Soacha",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Sopó",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Zipaquirá",
+      "dominio_proposto": "Bogotá_Cundinamarca AR",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Cartagena",
+      "dominio_proposto": "Cartagena AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Turbaco",
+      "dominio_proposto": "Cartagena AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Tunja",
+      "dominio_proposto": "Tunja AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Manizales",
+      "dominio_proposto": "Manizales AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Villamaría",
+      "dominio_proposto": "Manizales AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Popayán",
+      "dominio_proposto": "Popayán AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Valledupar",
+      "dominio_proposto": "Valledupar AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Montería",
+      "dominio_proposto": "Montería AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Neiva",
+      "dominio_proposto": "Neiva AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Santa Marta",
+      "dominio_proposto": "Santa Marta AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Villavicencio",
+      "dominio_proposto": "Villavicencio AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Pasto",
+      "dominio_proposto": "Pasto AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Cúcuta",
+      "dominio_proposto": "Cúcuta AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "El Zulia",
+      "dominio_proposto": "Cúcuta AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Los Patios",
+      "dominio_proposto": "Cúcuta AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Villa del Rosario",
+      "dominio_proposto": "Cúcuta AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Armenia",
+      "dominio_proposto": "Armenia AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Pereira",
+      "dominio_proposto": "Centro Occidente AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Dosquebradas",
+      "dominio_proposto": "Centro Occidente AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Bucaramanga",
+      "dominio_proposto": "Bucaramanga AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Floridablanca",
+      "dominio_proposto": "Bucaramanga AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Girón",
+      "dominio_proposto": "Bucaramanga AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Piedecuesta",
+      "dominio_proposto": "Bucaramanga AM",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Ibagué",
+      "dominio_proposto": "Ibagué AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Cali",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Jamundí",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Palmira",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
+    },
+    {
+      "municipio": "Yumbo",
+      "dominio_proposto": "Cali AU",
+      "status": "confirmado_no_projeto",
+      "fonte_icoced_municipal": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
+      "codigo_divipola": null,
+      "habilitado_no_parser": true,
+      "observacao": "Associação documentada na ficha metodológica ICOCED do DANE (fevereiro/2022); código DIVIPOLA não verificado."
     }
   ]
 }

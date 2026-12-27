@@ -5,10 +5,9 @@
   "indicador": "ICOCED",
   "referencia_anexo": "outubro/2026, Anexo 1",
   "base_indice": "dezembro/2021 = 100",
-  "status": "57 municípios documentados na ficha metodológica DANE de fevereiro/2022; aliases operacionais mantidos da versão anterior até atualizar auditoria e testes",
-  "aviso": "Índices representam domínios geográficos e não municípios isolados. Lista de 2022; verificar alterações posteriores.",
+  "status": "57 municípios documentados na ficha metodológica DANE de fevereiro/2022; aliases habilitados",
+  "aviso": "Índices pertencem ao domínio geográfico, não ao município isolado. Cobertura conforme ficha DANE de fevereiro/2022.",
   "fonte_url": "https://www.dane.gov.co/files/operaciones/ICOCED/anex-ICOCED-oct2026.xlsx",
-  "fonte_composicao_municipal_url": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf",
   "dominios": [
     {
       "nome": "Valle del Aburra",
@@ -26,7 +25,7 @@
         "Sabaneta"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Barranquilla AM",
@@ -38,7 +37,7 @@
         "Soledad"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Bogotá_Cundinamarca AR",
@@ -58,7 +57,7 @@
         "Zipaquirá"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Cartagena AU",
@@ -67,7 +66,7 @@
         "Turbaco"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Tunja AU",
@@ -75,7 +74,7 @@
         "Tunja"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Manizales AU",
@@ -84,7 +83,7 @@
         "Villamaría"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Popayán AU",
@@ -92,7 +91,7 @@
         "Popayán"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Valledupar AU",
@@ -100,7 +99,7 @@
         "Valledupar"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Montería AU",
@@ -108,7 +107,7 @@
         "Montería"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Neiva AU",
@@ -116,7 +115,7 @@
         "Neiva"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Santa Marta AU",
@@ -124,7 +123,7 @@
         "Santa Marta"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Villavicencio AU",
@@ -132,7 +131,7 @@
         "Villavicencio"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Pasto AU",
@@ -140,7 +139,7 @@
         "Pasto"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Cúcuta AM",
@@ -151,7 +150,7 @@
         "Villa del Rosario"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Armenia AU",
@@ -159,7 +158,7 @@
         "Armenia"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Centro Occidente AM",
@@ -168,7 +167,7 @@
         "Dosquebradas"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Bucaramanga AM",
@@ -179,7 +178,7 @@
         "Piedecuesta"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Ibagué AU",
@@ -187,7 +186,7 @@
         "Ibagué"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     },
     {
       "nome": "Cali AU",
@@ -198,16 +197,68 @@
         "Yumbo"
       ],
       "composicao_municipal_completa_verificada": true,
-      "observacao": "Composição documentada na ficha metodológica ICOCED DANE, fevereiro/2022."
+      "observacao": "Composição documentada na ficha metodológica DANE de fevereiro/2022."
     }
   ],
   "aliases_consulta": {
+    "armenia": "Armenia AU",
+    "barbosa": "Valle del Aburra",
+    "barranquilla": "Barranquilla AM",
+    "bello": "Valle del Aburra",
     "bogota": "Bogotá_Cundinamarca AR",
-    "medellin": "Valle del Aburra",
-    "medelin": "Valle del Aburra",
+    "bucaramanga": "Bucaramanga AM",
+    "cajica": "Bogotá_Cundinamarca AR",
+    "caldas": "Valle del Aburra",
     "cali": "Cali AU",
-    "palmira": "Cali AU",
+    "cartagena": "Cartagena AU",
+    "chia": "Bogotá_Cundinamarca AR",
+    "copacabana": "Valle del Aburra",
+    "cota": "Bogotá_Cundinamarca AR",
+    "cucuta": "Cúcuta AM",
+    "dosquebradas": "Centro Occidente AM",
+    "el zulia": "Cúcuta AM",
+    "envigado": "Valle del Aburra",
+    "facatativa": "Bogotá_Cundinamarca AR",
+    "floridablanca": "Bucaramanga AM",
+    "funza": "Bogotá_Cundinamarca AR",
+    "fusagasuga": "Bogotá_Cundinamarca AR",
+    "galapa": "Barranquilla AM",
+    "girardota": "Valle del Aburra",
+    "giron": "Bucaramanga AM",
+    "ibague": "Ibagué AU",
+    "itagui": "Valle del Aburra",
     "jamundi": "Cali AU",
-    "yumbo": "Cali AU"
-  }
+    "la calera": "Bogotá_Cundinamarca AR",
+    "la estrella": "Valle del Aburra",
+    "los patios": "Cúcuta AM",
+    "madrid": "Bogotá_Cundinamarca AR",
+    "malambo": "Barranquilla AM",
+    "manizales": "Manizales AU",
+    "medelin": "Valle del Aburra",
+    "medellin": "Valle del Aburra",
+    "monteria": "Montería AU",
+    "mosquera": "Bogotá_Cundinamarca AR",
+    "neiva": "Neiva AU",
+    "palmira": "Cali AU",
+    "pasto": "Pasto AU",
+    "pereira": "Centro Occidente AM",
+    "piedecuesta": "Bucaramanga AM",
+    "popayan": "Popayán AU",
+    "puerto colombia": "Barranquilla AM",
+    "rionegro": "Valle del Aburra",
+    "sabaneta": "Valle del Aburra",
+    "santa marta": "Santa Marta AU",
+    "soacha": "Bogotá_Cundinamarca AR",
+    "soledad": "Barranquilla AM",
+    "sopo": "Bogotá_Cundinamarca AR",
+    "tunja": "Tunja AU",
+    "turbaco": "Cartagena AU",
+    "valledupar": "Valledupar AU",
+    "villa del rosario": "Cúcuta AM",
+    "villamaria": "Manizales AU",
+    "villavicencio": "Villavicencio AU",
+    "yumbo": "Cali AU",
+    "zipaquira": "Bogotá_Cundinamarca AR"
+  },
+  "fonte_composicao_municipal_url": "https://www.dane.gov.co/files/investigaciones/fichas/precios-y-costos/FICHA-MET-ICOCED-FEB2022.pdf"
 }
